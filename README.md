@@ -1,5 +1,7 @@
 # Individual Accessories
 
+**Requires VISE (VI Script Extender).** Install and enable VISE before launching the mod.
+
 Customize Jason and Lucia independently using the original accessory wheel. Equip or remove hats and glasses without your partner automatically copying your accessories.
 
 ## Features
